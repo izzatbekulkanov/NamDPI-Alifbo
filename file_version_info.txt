@@ -4,8 +4,8 @@
 #
 VSVersionInfo(
   ffi=FixedFileInfo(
-    filevers=(2, 0, 5, 0),
-    prodvers=(2, 0, 5, 0),
+    filevers=(2, 1, 0, 0),
+    prodvers=(2, 1, 0, 0),
     mask=0x3f,
     flags=0x0,
     OS=0x40004,
@@ -20,12 +20,12 @@ VSVersionInfo(
         '040904B0',
         [StringStruct('CompanyName', 'Namangan davlat pedagogika instituti'),
         StringStruct('FileDescription', 'NamDPI alifbo - O\'zbek tili transliterator dasturi'),
-        StringStruct('FileVersion', '2.0.5.0'),
+        StringStruct('FileVersion', '2.1.0.0'),
         StringStruct('InternalName', 'NamDPI_Alifbo'),
         StringStruct('LegalCopyright', 'Copyright (C) 2026 Namangan davlat pedagogika instituti (NamDPI RTTM)'),
         StringStruct('OriginalFilename', 'NamDPI_Alifbo.exe'),
         StringStruct('ProductName', 'NamDPI alifbo'),
-        StringStruct('ProductVersion', '2.0.5.0')])
+        StringStruct('ProductVersion', '2.1.0.0')])
       ]), 
     VarFileInfo([VarStruct('Translation', [1033, 1200])])
   ]

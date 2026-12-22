@@ -3,7 +3,7 @@
 ; Raqamli ta'lim texnologiyalari markazi (NamDPI RTTM)
 
 #define MyAppName "NamDPI alifbo"
-#define MyAppVersion "2.0.5"
+#define MyAppVersion "2.1.0"
 #define MyAppPublisher "Namangan davlat pedagogika instituti Raqamli ta'lim texnologiyalari markazi"
 #define MyAppURL "https://nspi.uz"
 #define MyAppExeName "NamDPI_Alifbo.exe"
@@ -34,12 +34,12 @@ CloseApplicationsFilter=NamDPI_Alifbo.exe,NDPI_Alifbo.exe
 ; Rasmiy Windows VersionInfo (Antiviruslar uchun toza identifikatsiya)
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription=NamDPI alifbo o'rnatuvchi dasturi
-VersionInfoVersion=2.0.5.0
-VersionInfoTextVersion=2.0.5
+VersionInfoVersion=2.1.0.0
+VersionInfoTextVersion=2.1.0
 VersionInfoCopyright=Copyright (C) 2026 Namangan davlat pedagogika instituti
 VersionInfoProductName={#MyAppName}
-VersionInfoProductVersion=2.0.5.0
-VersionInfoProductTextVersion=2.0.5
+VersionInfoProductVersion=2.1.0.0
+VersionInfoProductTextVersion=2.1.0
 
 [Languages]
 Name: "uzbek"; MessagesFile: "compiler:Default.isl"
@@ -56,6 +56,7 @@ Name: "startup"; Description: "{cm:AutoStart}"; GroupDescription: "{cm:Additiona
 [Files]
 Source: "dist\NamDPI_Alifbo\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "app_icon.ico"; DestDir: "{app}"; Flags: ignoreversion
+Source: "app_icon.png"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\app_icon.ico"

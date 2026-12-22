@@ -37,10 +37,18 @@ def main():
         print("NamDPI alifbo allaqachon ishga tushirilgan!")
         sys.exit(0)
 
-    try:
-        ctypes.windll.shcore.SetProcessDpiAwareness(1)
-    except Exception:
-        pass
+    if sys.platform == "win32":
+        try:
+            # Per-Monitor DPI Aware v2 (sharp rendering at 125%/150%/200%)
+            ctypes.windll.user32.SetProcessDpiAwarenessContext(ctypes.c_void_p(-4))
+        except Exception:
+            try:
+                ctypes.windll.shcore.SetProcessDpiAwareness(2)
+            except Exception:
+                try:
+                    ctypes.windll.user32.SetProcessDPIAware()
+                except Exception:
+                    pass
 
     root = tk.Tk()
     root.title("NamDPI alifbo")
@@ -69,8 +77,16 @@ def main():
             engine.stop()
         except Exception:
             pass
-        root.quit()
-        root.destroy()
+        try:
+            if tray_holder[0] and tray_holder[0].icon:
+                tray_holder[0].icon.stop()
+        except Exception:
+            pass
+        try:
+            root.quit()
+            root.destroy()
+        except Exception:
+            pass
         sys.exit(0)
 
     # Pastki qatordagi zamonaviy panel (Taskbar Strip Panel)
